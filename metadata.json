@@ -1,0 +1,8 @@
+{
+  "name": "Interactive Wallpapers",
+  "description": "Interactive depth live wallpapers with gyro parallax, lamp toggles, live weather, and custom .iwall pack import/export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
